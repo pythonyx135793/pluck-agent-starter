@@ -1,0 +1,44 @@
+{
+  "hookPreview": {
+    "score": 1.53,
+    "verdict": "strong",
+    "probabilities": {
+      "0": 0.10757059043973301,
+      "1": 0.3771392027726063,
+      "2": 0.3972632441347455,
+      "3": 0.11802696265291523
+    },
+    "engine": "gemini-decision-1",
+    "latencyMs": 134
+  },
+  "mcpTools": [
+    "extract_url_markdown",
+    "detect_store_tech_stack",
+    "classify_buyer_intent",
+    "audit_seo_geo_meta",
+    "verify_email",
+    "inspect_domain_intel",
+    "inspect_github_repo",
+    "extract_reddit_thread",
+    "extract_shopify_product",
+    "check_tiktok_compliance",
+    "score_tiktok_hook",
+    "generate_tiktok_script",
+    "generate_objection_replies",
+    "audit_product_url",
+    "ask_product_host",
+    "list_live_drops"
+  ],
+  "x402Quote": {
+    "status": 402,
+    "description": "Deterministic structured Shopify & ecommerce product extractor: price, currency, variants, stock, images, facts ($0.005 Base USDC)",
+    "accepts": [
+      {
+        "network": "eip155:8453",
+        "amountAtomic": "5000",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0xF6e3166Bf52751813215A0e2BF2f96B6f7DdC228"
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "pluck-agent-starter",
+  "version": "1.0.0",
+  "description": "Minimal Node.js starter for Pluck: free previews, MCP over HTTP, x402 price quotes",
+  "main": "index.js",
+  "bin": {
+    "pluck-starter": "index.js"
+  },
+  "scripts": {
+    "demo": "node index.js demo",
+    "tools": "node index.js tools"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
